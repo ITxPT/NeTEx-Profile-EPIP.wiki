@@ -107,7 +107,7 @@
 |[LOS 3-10](#los-3-10)	 |   |    
 |[LOS 3-11](#los-3-11) | ✅    |   
 
-## NeTEx EPIP Based / Compatible Profiles
+# NeTEx EPIP Based / Compatible Profiles
 
 | Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
 |-----------------|-------------------|-----------------------|--------------------------------------------------------|
