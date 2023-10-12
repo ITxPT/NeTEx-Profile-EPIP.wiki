@@ -106,3 +106,17 @@
 |[LOS 3-9](#los-3-9)	 |   |   
 |[LOS 3-10](#los-3-10)	 |   |    
 |[LOS 3-11](#los-3-11) | ✅    |   
+
+## NeTEx EPIP Based / Compatible Profiles
+
+| Profile Name    | NeTEx EPIP Based | NeTEx EPIP Compatible | Documentation                                           |
+|-----------------|-------------------|-----------------------|--------------------------------------------------------|
+| Austria (AT)        | ✅                |                       | [Austrian profile](https://mobilitaetsverbuende.atlassian.net/wiki/spaces/NET/overview) |
+| Denmark   (DK)      | ✅                |                       | [Denmark profile](https://www.trafikstyrelsen.dk/Media/638013312835439194/Vejledning%20om%20brug%20af%20NeTEx.pdf) - [NAP in Denmark](https://www.trafikstyrelsen.dk/arbejdsomraader/kollektiv-trafik/statistik-og-data/krav-til-udstilling-af-data-til-rejseplanlaegning)|
+| France   (FR)       |                   | ✅                    | [French profile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/) - [Common profil](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-elements-communsF-v2.2.pdf) - [Stop Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2014/05/NF_Profil_NeTEx_pour_les_arrets-_F-_-_v2.pdf) - [Network Profil](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-pour-les-R%C3%A9seauxF-v2.1.pdf) - [Timetable profile](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF+Profil-NeTEx-pour-les-HorairesF-v2.1.pdf) - [Fare Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/11/NF_Profil-NeTEx-pour-les-TarifsF-v1.2.pdf) - [Parking profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/10/NF_Profil-NeTEx-pour-les-ParkingsF-v1.2a.pdf) - [Accessibility Profile](http://www.normes-donnees-tc.org/wp-content/uploads/2021/01/Profil-NeTEx-pour-laccessibiliteF-v2.2.pdf)|
+| Italy  (IT)         | ✅                |                       | [Italian profile](https://netex-cen.eu/implementation/italian-implementation/) |
+| Netherlands  (NL)   | ✅                |                       | [Netherlands profile](https://bison.dova.nu/standaarden/nederlands-netex-profiel) - [Bison Fares](https://bison.dova.nu/sites/default/files/bison_prijzen_producten_en_tarieven_v8.1.3.0_release.pdf) |
+| Nordic (Norway, Sweden, Finland, Denmark)         |                   | ✅                    | [Nordic profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) |
+| Slovenija  (SI)     |                   | ✅                    | [Slovenian profile](https://www.nap.si/_resources/profiles/NeTEx_SI_Profile_v2.pdf) |
+| UK    (GB)          |                   | ✅                    | [UK profile](http://netex.uk/farexchange/) - [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf) - [Stop and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf) - [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf) |
+
